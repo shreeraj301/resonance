@@ -6,6 +6,18 @@ A music visualizer and synthesizer that runs in the browser.
 
 Live demo: https://resonance-delta-three.vercel.app
 
+## Resonance 2.0
+
+The home page opens the self-contained 2.0 instrument. You can also open
+[`public/resonance-2.0.html`](public/resonance-2.0.html) directly in a browser.
+It includes nine visualizers, eight built-in loops, a dual-oscillator synth,
+phrase Capture, local scenes, and recording/export. Microphone, MIDI, and
+recording depend on browser capabilities and permissions.
+
+The original instrument is still available at
+[Classic mode](https://resonance-delta-three.vercel.app/?classic=true).
+Its controls are documented below.
+
 ## Run it
 
 ```bash

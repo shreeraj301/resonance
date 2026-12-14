@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.0
+
+- Make the standalone 2.0 instrument the default. Keep the original at `/?classic=true`.
+- Add nine visual modes, eight built-in loops, dual oscillators, phrase Capture, scenes, and recording/export.
+
 ## 0.1.0 - 2026-11-03
 
 First public release.
